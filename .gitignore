@@ -1,0 +1,8 @@
+# web/ is its own separate git repository (created by create-next-app),
+# not a subdirectory of this one. Ignore it here so it doesn't show up as
+# an untracked embedded repo / confusing gitlink.
+web/
+
+# OS/editor cruft
+.DS_Store
+*.swp
